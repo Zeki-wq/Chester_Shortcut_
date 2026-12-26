@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+/installer/target/
+**/*.rs.bk
+*.pdb
+*.old.exe
+chester-island-old-*.exe
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
